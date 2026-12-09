@@ -1,1 +1,2 @@
-
+O git init serve para tornar uma pasta comum em formato git, para que os arquivos sejam lidos, alterados e/ou salvos pelo próprio git.
+Basicamente uma estrutura que permite o git acompanhar aquela pasta.
