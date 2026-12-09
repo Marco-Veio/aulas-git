@@ -1,1 +1,4 @@
+git add
 
+sua funcão é adicionar qualquer alteração feita como: Arquivos novos, alteração de codigos ou deleção, podendo escolher 
+escolher se são todos arquivos "." ou somente alguns especificos utilizando os nomes deles 
