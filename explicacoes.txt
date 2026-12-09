@@ -1,1 +1,11 @@
-quando você executar esse comando ele salvou a mensagem no repositório.
+o comando git commit -m "mensagem"
+quando você executar esse comando ele salvou a alterações no repositório.
+
+Explicação_LOGS:
+
+Exibe o Histórico de commits de um repositório GIT,
+permite mostrar quem fez as alterações e permite enteder a Evolução do Projeto.
+
+## MERGE
+
+- Combina as alterações feitas dentro da branch em questão
