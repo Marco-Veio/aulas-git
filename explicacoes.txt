@@ -2,3 +2,7 @@ Explicação_LOGS:
 
 Exibe o Histórico de commits de um repositório GIT,
 permite mostrar quem fez as alterações e permite enteder a Evolução do Projeto.
+
+## MERGE
+
+- Combina as alterações feitas dentro da branch em questão
