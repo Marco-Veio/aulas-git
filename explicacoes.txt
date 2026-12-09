@@ -1,1 +1,3 @@
+git remote add origin
 
+O comando serve para conectar o respositorio local do git a um respositorio remoto
