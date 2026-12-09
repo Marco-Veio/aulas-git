@@ -1,1 +1,3 @@
+## MERGE
 
+- Combina as alterações feitas dentro da branch em questão
