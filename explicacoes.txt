@@ -4,3 +4,7 @@ exemplo:
 
 git branch = lista as branches
 git branch <nome da branch> = cria uma branch com o nome escolhido
+
+## MERGE
+
+- Combina as alterações feitas dentro da branch em questão
