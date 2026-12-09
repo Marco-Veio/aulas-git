@@ -1,3 +1,10 @@
+o comando "git branch" serve para listar, criar, renomear ou excluir uma branch, dependendo de sua variação
+
+exemplo:
+
+git branch = lista as branches
+git branch <nome da branch> = cria uma branch com o nome escolhido
+
 ## MERGE
 
 - Combina as alterações feitas dentro da branch em questão
